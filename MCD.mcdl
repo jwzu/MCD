@@ -1,0 +1,267 @@
+{
+  "Nom": "MCD",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+      "Nom": "DEVLOPPEUR",
+      "X": 440,
+      "Y": 230,
+      "Attributs": [
+        {
+          "Nom": "numDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "pseudo",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "nomDev",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "dateArrivee",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "48d984b9-92c6-4054-87b1-8d68b73c2cb2",
+      "Nom": "JEU",
+      "X": 800,
+      "Y": 100,
+      "Attributs": [
+        {
+          "Nom": "codeJeu",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "titre",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "b0a6437a-f7b6-4ac7-9212-51362c15b442",
+      "Nom": "EQUIPE",
+      "X": 130,
+      "Y": 150,
+      "Attributs": [
+        {
+          "Nom": "codeEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nomEquipe",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "9c6c4ee9-2b36-4709-8f64-03febd3681b8",
+      "Nom": "SPECIALITE",
+      "X": 430,
+      "Y": 450,
+      "Attributs": [
+        {
+          "Nom": "codeSpecialiste",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "libelleSpecialiste",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        },
+        {
+          "Nom": "tarifHoraire",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "2e658562-6723-42ac-9ab7-6ce3daa2c427",
+      "Nom": "CHEF DE PROJET",
+      "X": 550,
+      "Y": 110,
+      "Attributs": [
+        {
+          "Nom": "nomChefDeProjet",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "projet",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "48d984b9-92c6-4054-87b1-8d68b73c2cb2",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "7eb8cb0c-0c90-4bbc-9d29-78fdb2d4e2c9",
+      "Nom": "CONTRIBUER",
+      "X": 650,
+      "Y": 190,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "48d984b9-92c6-4054-87b1-8d68b73c2cb2",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b0a6437a-f7b6-4ac7-9212-51362c15b442",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "f0d49c85-2643-4a46-a60f-2cf9f702fd9b",
+      "Nom": "PRODUIRE",
+      "X": 450,
+      "Y": 60,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "b0a6437a-f7b6-4ac7-9212-51362c15b442",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "f7681478-5f1e-4d6f-8193-8a3d1f544a0d",
+      "Nom": "APPARTENIR",
+      "X": 250,
+      "Y": 240,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "b0a6437a-f7b6-4ac7-9212-51362c15b442",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "0,1",
+          "Role": ""
+        }
+      ],
+      "Id": "704009f9-56dd-41be-bf79-682ae20e0497",
+      "Nom": "DIRIGER",
+      "X": 190,
+      "Y": 340,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "9c6c4ee9-2b36-4709-8f64-03febd3681b8",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "3ff6cf78-e6f0-43f7-8078-79503de1f39a",
+      "Nom": "AVOIR",
+      "X": 440,
+      "Y": 340,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "48d984b9-92c6-4054-87b1-8d68b73c2cb2",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "2b3375a3-7394-4d6e-967f-6deca827de91",
+      "Nom": "TRAVAILLER SUR",
+      "X": 670,
+      "Y": 320,
+      "Attributs": [
+        {
+          "Nom": "nbHeures",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "2e658562-6723-42ac-9ab7-6ce3daa2c427",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "b0a6437a-f7b6-4ac7-9212-51362c15b442",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "d6e9c3a4-b92f-463c-a509-417309f9d0d1",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "48d984b9-92c6-4054-87b1-8d68b73c2cb2",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "94d487bb-0e64-45df-ba6c-820dd2337a97",
+      "Nom": "COMMANDER",
+      "X": 330,
+      "Y": 150,
+      "Attributs": []
+    }
+  ]
+}
