@@ -1,0 +1,162 @@
+{
+  "Nom": "mcd2",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "737197a6-1ea4-472c-8e32-19495403140f",
+      "Nom": "CORPS_CELESTE",
+      "X": 520,
+      "Y": 400,
+      "Attributs": [
+        {
+          "Nom": "idCorps",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "8d5c361d-1ddb-4dd7-b981-3c046f4fbd67",
+      "Nom": "TYPE_CORPS",
+      "X": 280,
+      "Y": 590,
+      "Attributs": [
+        {
+          "Nom": "idType",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "libelle",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "4644c19a-76b2-4529-99af-c18b9282401c",
+      "Nom": "SYSTEME",
+      "X": 510,
+      "Y": 610,
+      "Attributs": [
+        {
+          "Nom": "idSysteme",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Id": "0caca1d9-5a13-4df8-bb4a-f16cf5d4793b",
+      "Nom": "MATIERE",
+      "X": 890,
+      "Y": 400,
+      "Attributs": [
+        {
+          "Nom": "idMatiere",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        },
+        {
+          "Nom": "nom",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "737197a6-1ea4-472c-8e32-19495403140f",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "737197a6-1ea4-472c-8e32-19495403140f",
+          "Cardinalite": "0,1",
+          "Role": ""
+        }
+      ],
+      "Id": "b29f1a79-d213-4865-9b07-4a282a79cba0",
+      "Nom": "ORBITER",
+      "X": 520,
+      "Y": 260,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "737197a6-1ea4-472c-8e32-19495403140f",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "8d5c361d-1ddb-4dd7-b981-3c046f4fbd67",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "775cf988-f4e2-4360-b50b-49fab089e22a",
+      "Nom": "ETRE DE TYPE",
+      "X": 290,
+      "Y": 410,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "737197a6-1ea4-472c-8e32-19495403140f",
+          "Cardinalite": "1,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "0caca1d9-5a13-4df8-bb4a-f16cf5d4793b",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "6a62594d-8f01-4e08-9231-8d632a8582a0",
+      "Nom": "COMPOSER",
+      "X": 730,
+      "Y": 400,
+      "Attributs": [
+        {
+          "Nom": "quantit\u00E9",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": false
+        }
+      ]
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "737197a6-1ea4-472c-8e32-19495403140f",
+          "Cardinalite": "1,1",
+          "Role": ""
+        },
+        {
+          "EntiteId": "4644c19a-76b2-4529-99af-c18b9282401c",
+          "Cardinalite": "0,n",
+          "Role": ""
+        }
+      ],
+      "Id": "435402d7-2f1c-4dba-953b-024d94504896",
+      "Nom": "APPARTENIR",
+      "X": 510,
+      "Y": 510,
+      "Attributs": []
+    }
+  ]
+}
